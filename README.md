@@ -1,16 +1,53 @@
-# React + Vite
+# Global Asset Ledger
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Global Asset Ledger is a React-based application designed to efficiently render and filter 5000+ asset records while maintaining smooth UI performance.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Virtualized rendering to handle large datasets efficiently
+- Debounced search input to prevent unnecessary filtering calls
+- Optimized filtering logic using useMemo
+- Category-based filtering system
+- Smooth and responsive UI performance
 
-## React Compiler
+## 🛠 Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript (ES6+)
+- CSS
+- Library Used : React Virtuoso
 
-## Expanding the ESLint configuration
+## 📦 Installation & Setup
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clone the repository:
+
+   git clone https://github.com/Saloninaik12/global-asset-ledger.git
+
+2. Navigate to the project directory:
+
+   cd global-asset-ledger
+
+3. Install dependencies:
+
+   npm install
+
+4. Start the development server:
+
+   npm start
+
+The application will run at:
+http://localhost:3000
+
+## 🧠 Performance Optimization Techniques Used
+
+### 1. Virtualization
+Only the items visible in the viewport are rendered in the DOM, preventing performance issues caused by rendering all 5000 elements at once.
+
+### 2. Debouncing
+Search filtering is triggered only after the user stops typing, reducing unnecessary function calls.
+
+### 3. useMemo
+Filtering results are memoized and recalculated only when dependencies (search term or filters) change.
+
+## 📹 Demo Video
+(https://drive.google.com/file/d/1UoKKZjdwsmhwdyUQ9LlE-0ie1HzRk_kx/view?usp=sharing)
